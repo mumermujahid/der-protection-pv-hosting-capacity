@@ -1,0 +1,7 @@
+Relay,Mode,Pickup_Primary_A,TDS,TripTarget_or_Note
+R1,Grid-connected,661.6,0.283,CB1
+R2,Grid-connected,596.2,0.179,CB2
+R2,Full-feeder island,260.0,0.1,CB2
+R2,PV-local island,,,CB2 structurally isolated
+R3,OC1 Forward,212.6,0.1,CB3
+R3,OC2 Reverse,120.1,0.1,CB3

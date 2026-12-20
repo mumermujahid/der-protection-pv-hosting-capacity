@@ -1,0 +1,14 @@
+BranchID,Type,FromBus,ToBus
+T1,Transformer,115kV Sub,650
+T2,Transformer,633,634
+Cable2,Cable,692,675
+Cable3,Cable,684,652
+Line2,Line,650,632
+Line6,Line,632,671
+Line8,Line,671,680
+Line10,Line,632,633
+Line13,Line,632,645
+Line15,Line,645,646
+Line17,Line,671,684
+Line19,Line,684,611
+CB3,Tie Breaker,671,692

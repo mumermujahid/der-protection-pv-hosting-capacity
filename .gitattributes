@@ -1,2 +1,18 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+
+*.m        text eol=crlf
+*.bat      text eol=crlf
+*.csv      text eol=lf
+*.md       text eol=lf
+*.tex      text eol=lf
+
+*.slx      binary
+*.slxc     binary
+*.mat      binary
+*.zip      binary
+*.pdf      binary
+*.png      binary
+*.jpg      binary
+*.xls      binary
+*.xlsx     binary
+*.docx     binary

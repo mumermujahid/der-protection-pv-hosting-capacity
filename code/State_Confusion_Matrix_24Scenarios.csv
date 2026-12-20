@@ -1,0 +1,4 @@
+,Pred_SG1_Grid,Pred_SG2_FullIsland,Pred_SG3_PVLocal
+True_SG1_Grid,8,0,0
+True_SG2_FullIsland,0,8,0
+True_SG3_PVLocal,0,0,8

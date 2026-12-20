@@ -1,0 +1,6 @@
+Layer,SimulinkBlock,InputWidth,OutputWidth,SignalDefinition
+1,Layer_1_Field_Devices,15,15,"[1:PT1_MW, 2:ILine6_A, 3:CB1, 4:CB2, 5:Timestamp_s, 6:Seq_ID, 7:Base_Latency_ms, 8:Packet_Avail, 9:Auth_Valid, 10:Trip_Cmd, 11:Prev_Seq_ID, 12:True_State, 13:ETAP_Trip_Time_ms, 14:Attack_Mode, 15:Defense_Enable]"
+2,Layer_2_Communication,15,17,"Appends [16:comm_ok, 17:comm_latency_ms] (nominal 35 ms + bounded jitter <= 100 ms budget)"
+3,Layer_3_Protocol_Framing,17,18,"Appends [18:protocol_ok] (IEC 61850 / Modbus sequence and timestamp framing check)"
+4,Layer_4_Security_Firewall,18,26,"Injects selected attack (0..5) and runs 5-gate firewall; appends [19:FDI, 20:Replay, 21:DoS, 22:Delay, 23:Spoof, 24:Firewall_Valid, 25:Effective_Security_OK, 26:Defense_Enabled]"
+5,Layer_5_Control_Centre,26,10,"[1:True_State, 2:Detected_State, 3:Selected_SG, 4:Operator_Alarm, 5:Fallback_Active, 6:R2_Pickup_A, 7:R3_Pickup_A, 8:R3_Dir, 9:Total_Clear_Time_ms, 10:CTI_Limit_ms]"

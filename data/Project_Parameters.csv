@@ -1,0 +1,12 @@
+Parameter,Value,Source
+Nominal feeder voltage,4.16 kV,Paper Section III
+System frequency,60 Hz,ETAP Load Flow Complete report
+PV DC rating,520.35 kW,Paper Table IV
+PV AC rating,468.33 kVA,Paper Table IV
+Secondary DER rating,1000 kVA,Paper Table VI; final as-built
+T1 rating,5 MVA,Paper Section III / ETAP transformer report
+T2 final rating,750 kVA,Paper Section III / ETAP Load Flow Transformer report
+Communication base latency,35 ms,Paper Section VII
+Communication maximum latency,100 ms,Paper Section VII
+State detector PT1 threshold,0.05 MW,Paper Eq. (6)
+State detector Line6 threshold,5 A,Paper Eq. (6)

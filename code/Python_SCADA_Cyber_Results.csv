@@ -1,0 +1,7 @@
+Attack_Mode,Unprotected_ACC_SG_Pct,Unprotected_Correct,Defenses_Triggered,Protected_Safe_Compliance_Pct,Max_Clearing_Time_ms,CTI_Limit_ms
+NONE,100.0,24/24,0/24,100.0,250.18,300.0
+FDI,33.33,8/24,16/24,100.0,250.18,300.0
+REPLAY,33.33,8/24,24/24,100.0,N/A (Rejected),300.0
+DOS,33.33,8/24,24/24,100.0,N/A (Rejected),300.0
+DELAY,100.0,24/24,24/24,100.0,N/A (Rejected),300.0
+SPOOF,100.0,24/24,24/24,100.0,N/A (Rejected),300.0

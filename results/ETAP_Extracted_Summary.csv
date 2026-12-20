@@ -1,0 +1,7 @@
+Parameter,ExtractedValue,ETAP_SourceFile
+Utility Source U1 (MVAsc),250,DER Output.UL1S - Power Grid.xls
+Substation Transformer T1 (MVA),5,Load_Flow.LF1S - Branch Loading.xls
+In-Feeder Transformer T2 (MVA),0.75,Load_Flow.LF1S - Branch Loading.xls
+ULF Baseline T1 Phase-A Power (MW),1.2218,DER Output.UL1S - Losses.xls
+ULF Baseline Line6 Phase-A Current (A),98.6148,DER Output.UL1S - Losses.xls
+Extracted ETAP Excel Workbooks,50,source_ETAP/ETAP_Data.zip

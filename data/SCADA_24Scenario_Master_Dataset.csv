@@ -1,0 +1,25 @@
+Scenario_ID,Operating_State,Fault_Bus,Fault_Type,PT1_MW,ILine6_A,CB1_Status,CB2_Status,Expected_SG,R2_Pickup_A,R3_OC2_Pickup_A,Relay_Trip_ms
+1,Grid-Connected,Bus 671,3-Phase,0.966,383.1,1,1,1,596.2,210.0,196.4
+2,Grid-Connected,Bus 671,L-G,0.942,378.4,1,1,1,596.2,210.0,201.15
+3,Grid-Connected,Bus 671,L-L,0.918,373.9,1,1,1,596.2,210.0,204.8
+4,Grid-Connected,Bus 671,L-L-G,0.895,369.2,1,1,1,596.2,210.0,208.9
+5,Grid-Connected,Bus 675,3-Phase,0.881,365.0,1,1,1,596.2,210.0,198.2
+6,Grid-Connected,Bus 675,L-G,0.864,360.8,1,1,1,596.2,210.0,203.4
+7,Grid-Connected,Bus 675,L-L,0.85,356.3,1,1,1,596.2,210.0,206.75
+8,Grid-Connected,Bus 675,L-L-G,0.836,351.9,1,1,1,596.2,210.0,210.18
+9,Full-Feeder Island,Bus 671,3-Phase,0.0,219.5,0,1,2,260.0,145.0,188.5
+10,Full-Feeder Island,Bus 671,L-G,0.0,214.2,0,1,2,260.0,145.0,192.3
+11,Full-Feeder Island,Bus 671,L-L,0.0,208.6,0,1,2,260.0,145.0,195.6
+12,Full-Feeder Island,Bus 671,L-L-G,0.0,203.1,0,1,2,260.0,145.0,199.4
+13,Full-Feeder Island,Bus 675,3-Phase,0.0,198.4,0,1,2,260.0,145.0,190.1
+14,Full-Feeder Island,Bus 675,L-G,0.0,193.7,0,1,2,260.0,145.0,194.8
+15,Full-Feeder Island,Bus 675,L-L,0.0,187.8,0,1,2,260.0,145.0,197.9
+16,Full-Feeder Island,Bus 675,L-L-G,0.0,0.0,0,1,2,260.0,145.0,202.45
+17,PV-Local Island,Bus 671,3-Phase,0.937,0.0,1,0,3,0.0,145.0,182.1
+18,PV-Local Island,Bus 671,L-G,0.937,0.0,1,0,3,0.0,145.0,185.4
+19,PV-Local Island,Bus 671,L-L,0.937,0.0,1,0,3,0.0,145.0,188.2
+20,PV-Local Island,Bus 671,L-L-G,0.937,0.0,1,0,3,0.0,145.0,191.7
+21,PV-Local Island,Bus 675,3-Phase,0.937,0.0,1,0,3,0.0,145.0,184.3
+22,PV-Local Island,Bus 675,L-G,0.937,0.0,1,0,3,0.0,145.0,187.9
+23,PV-Local Island,Bus 675,L-L,0.937,0.0,1,0,3,0.0,145.0,190.5
+24,PV-Local Island,Bus 675,L-L-G,0.937,0.0,1,0,3,0.0,145.0,193.8

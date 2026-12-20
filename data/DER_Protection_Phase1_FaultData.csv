@@ -1,0 +1,25 @@
+ScenarioID,FaultBus,FaultType,OperatingState,CB1_Closed,CB2_Closed,TotalFaultCurrent_kA,ReportedRelay,RelayPickupTime_ms,BreakerTripTime_ms,ReportedTimingPair_ms,Status
+1,675,3-Phase,Grid-connected,1,1,3.606,R3,111,195,111/195,Cleared
+2,675,3-Phase,Full-feeder island,0,1,2.477,R3,145,228,145/228,Cleared
+3,675,3-Phase,PV-local island,1,0,2.211,R3,163,246,163/246,Cleared
+4,675,LG,Grid-connected,1,1,2.959,R3,123,206,123/206,Cleared
+5,675,LG,Full-feeder island,0,1,1.963,R3,176,259,176/259,Cleared
+6,675,LG,PV-local island,1,0,1.597,R3,246,330,246/330,Cleared
+7,675,LL,Grid-connected,1,1,3.111,R3,117,201,117/201,Cleared
+8,675,LL,Full-feeder island,0,1,2.136,R3,156,239,156/239,Cleared
+9,675,LL,PV-local island,1,0,1.907,R3,177,260,177/260,Cleared
+10,675,LLG,Grid-connected,1,1,3.502,R3,113,197,113/197,Cleared
+11,675,LLG,Full-feeder island,0,1,2.353,R3,151,234,151/234,Cleared
+12,675,LLG,PV-local island,1,0,2.068,R3,174,257,174/257,Cleared
+13,671,3-Phase,Grid-connected,1,1,5.535,R2,303,386,303/386,Cleared
+14,671,3-Phase,Full-feeder island,0,1,2.818,R3(Rev),143,226,143/226,Cleared
+15,671,3-Phase,PV-local island,1,0,2.374,R3(Rev),143,226,143/226,Cleared
+16,671,LG,Grid-connected,1,1,3.870,R2,368,451,368/451,Cleared
+17,671,LG,Full-feeder island,0,1,2.062,R3(Rev),153,236,153/236,Cleared
+18,671,LG,PV-local island,1,0,1.573,R3(Rev),154,237,154/237,Cleared
+19,671,LL,Grid-connected,1,1,4.789,R2,327,410,327/410,Cleared
+20,671,LL,Full-feeder island,0,1,2.435,R3(Rev),153,236,153/236,Cleared
+21,671,LL,PV-local island,1,0,2.050,R3(Rev),153,237,153/237,Cleared
+22,671,LLG,Grid-connected,1,1,5.100,R2,316,399,316/399,Cleared
+23,671,LLG,Full-feeder island,0,1,2.612,R3(Rev),145,228,145/228,Cleared
+24,671,LLG,PV-local island,1,0,2.168,R3(Rev),145,228,145/228,Cleared

@@ -1,0 +1,25 @@
+ScenarioID,FaultBus,FaultType,OperatingState,PT1_MW,ILine6_A,Selected_SG,R2_Pickup_A,R3_Pickup_A,Total_Clear_Time_ms,CTI_Limit_ms
+1,675,3-Phase,Grid-connected,0.932,351.9,1,596.2,212.6,150.48,300
+2,675,LG,Grid-connected,0.836,383.1,1,596.2,212.6,159.36,300
+3,675,LL,Grid-connected,0.966,383.1,1,596.2,212.6,151.69,300
+4,675,LLG,Grid-connected,0.932,351.9,1,596.2,212.6,151.24,300
+5,671,3-Phase,Grid-connected,0.836,383.1,1,596.2,212.6,224,300
+6,671,LG,Grid-connected,0.966,383.1,1,596.2,212.6,245.25,300
+7,671,LL,Grid-connected,0.932,351.9,1,596.2,212.6,230.45,300
+8,671,LLG,Grid-connected,0.836,383.1,1,596.2,212.6,229.15,300
+9,675,3-Phase,Full-feeder island,0,187.8,2,260,120.1,182.99,300
+10,675,LG,Full-feeder island,0,219.5,2,260,120.1,210.6,300
+11,675,LL,Full-feeder island,0,187.8,2,260,120.1,192.63,300
+12,675,LLG,Full-feeder island,0,219.5,2,260,120.1,190.5,300
+13,671,3-Phase,Full-feeder island,0,187.8,2,260,120.1,179.73,300
+14,671,LG,Full-feeder island,0,219.5,2,260,120.1,187.57,300
+15,671,LL,Full-feeder island,0,187.8,2,260,120.1,190.9,300
+16,671,LLG,Full-feeder island,0,219.5,2,260,120.1,184.2,300
+17,675,3-Phase,PV-local island,0.937,0,3,0,120.1,198.54,300
+18,675,LG,PV-local island,0.937,0,3,0,120.1,250.18,300
+19,675,LL,PV-local island,0.937,0,3,0,120.1,215.93,300
+20,675,LLG,PV-local island,0.937,0,3,0,120.1,212.32,300
+21,671,3-Phase,PV-local island,0.937,0,3,0,120.1,177.73,300
+22,671,LG,PV-local island,0.937,0,3,0,120.1,190.26,300
+23,671,LL,PV-local island,0.937,0,3,0,120.1,192.46,300
+24,671,LLG,PV-local island,0.937,0,3,0,120.1,182.1,300

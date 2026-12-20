@@ -1,0 +1,7 @@
+TestMode,Unprotected_Correct_of_24,Unprotected_ACC_SG_Pct,Defenses_Triggered_of_24,Safe_SG1_Fallbacks,Protected_Exact_State_Match,Max_Clear_Time_ms
+NONE (Clean Baseline),24,100,0,0,24,250.18
+FDI (Spoofed PT1),8,33.33,16,16,8,250.18
+REPLAY (Stale ts/Seq),8,33.33,24,24,8,467
+DOS (Packet Drop),8,33.33,24,24,8,250.18
+DELAY (150 ms > 100 ms),8,33.33,24,24,8,367
+SPOOF (Unauth Trip),24,100,24,24,8,250.18

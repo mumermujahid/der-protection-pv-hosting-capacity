@@ -1,0 +1,25 @@
+FaultBus,FaultType,OperatingState,TotalFaultCurrent_kA,ReportedRelay,ReportedTimingPair_ms
+675,3-Phase,Grid-connected,3.606,R3,111/195
+675,3-Phase,Full-feeder island,2.477,R3,145/228
+675,3-Phase,PV-local island,2.211,R3,163/246
+675,LG,Grid-connected,2.959,R3,123/206
+675,LG,Full-feeder island,1.963,R3,176/259
+675,LG,PV-local island,1.597,R3,246/330
+675,LL,Grid-connected,3.111,R3,117/201
+675,LL,Full-feeder island,2.136,R3,156/239
+675,LL,PV-local island,1.907,R3,177/260
+675,LLG,Grid-connected,3.502,R3,113/197
+675,LLG,Full-feeder island,2.353,R3,151/234
+675,LLG,PV-local island,2.068,R3,174/257
+671,3-Phase,Grid-connected,5.535,R2,303/386
+671,3-Phase,Full-feeder island,2.818,R3(Rev),143/226
+671,3-Phase,PV-local island,2.374,R3(Rev),143/226
+671,LG,Grid-connected,3.87,R2,368/451
+671,LG,Full-feeder island,2.062,R3(Rev),153/236
+671,LG,PV-local island,1.573,R3(Rev),154/237
+671,LL,Grid-connected,4.789,R2,327/410
+671,LL,Full-feeder island,2.435,R3(Rev),153/236
+671,LL,PV-local island,2.050,R3(Rev),153/237
+671,LLG,Grid-connected,5.1,R2,316/399
+671,LLG,Full-feeder island,2.612,R3(Rev),145/228
+671,LLG,PV-local island,2.168,R3(Rev),145/228
