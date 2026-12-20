@@ -74,6 +74,7 @@ Tested with Python 3.11, numpy >= 1.24, pandas >= 2.0, matplotlib >= 3.7.
 ### MATLAB/Simulink five-layer model (`matlab/`)
 
 ```matlab
+>> cd matlab
 >> RUN_PROJECT
 ```
 
@@ -120,8 +121,10 @@ five per-layer Scopes update live.
 | `Project_Parameters.csv` | Plant and system parameters with their sources |
 
 ### `matlab/`
-`RUN_PROJECT.m`, `RUN_ME.m`, `AdaptiveProtection_SCADA_5Layer.slx`,
-`MODEL_SIGNAL_MAP.csv`, and in `matlab/`: `build_scada_model.m`, `prepare_scada_data.m`,
+All files sit directly in `matlab/` (the deposit flattens the original
+project's subfolder): `RUN_PROJECT.m`, `RUN_ME.m`,
+`AdaptiveProtection_SCADA_5Layer.slx`, `MODEL_SIGNAL_MAP.csv`,
+`build_scada_model.m`, `prepare_scada_data.m`,
 `import_etap_excel_data.m`, `run_full_validation.m`, `open_model.m`,
 `export_layer_figures.m`, and the five layer functions `layer1_field_devices.m` through
 `layer5_control_centre.m`.
